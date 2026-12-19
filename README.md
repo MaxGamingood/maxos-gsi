@@ -1,5 +1,8 @@
 # MaxOS
 
+> [!WARNING]
+> **Deprecated:** MaxOS is no longer maintained, and I don't work on it anymore. This repository is kept for reference only.
+
 MaxOS is my own build of Android 16 for the LG V60 ThinQ 5G (timelm). It is a
 GSI built on the crDroid 16.2 + TrebleDroid base, with my own fixes and
 branding baked in at compile time instead of toggled by hand after every flash.
